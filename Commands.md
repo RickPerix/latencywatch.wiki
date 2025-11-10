@@ -58,7 +58,7 @@ Want to see all online players and their ping?
 ## 🚀 Designed for Admins
 
 LatencyWatch isn’t overloaded with commands.  
-Just the essentials—fast, predictable, and built for control.
+Just the essentials fast, predictable, and built for control.
 
 ---
 
