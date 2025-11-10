@@ -23,11 +23,11 @@ Use a permissions plugin such as **LuckPerms** to assign roles. There are also t
 
 Example with LuckPerms:
 
+/lp user RickPerix permission set latencywatch.reload true
+
 /lp user RickPerix permission set latencywatch.ping true
 
 /lp user RickPerix permission set latencywatch.pinglist true
-
-/lp user RickPerix permission set latencywatch.reload true
 
 ---
 
