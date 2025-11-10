@@ -17,24 +17,18 @@ You can edit it with any text editor like Notepad++, VS Code or even nano.
 ## 🔧 Available Settings
 
 ```yaml
+# -----------------------------
+# ⚙️ CORE PLUGIN SETTINGS
+# -----------------------------
 latencywatch:
+  # Whether LatencyWatch is active globally
   enabled: true
+
+  # List of players excluded from ping evaluation
+  # These players will NOT receive ping feedback or be listed in /pinglist
   excluded-players:
     - "ExampleUser"
-
-ping-display:
-  threshold-warning: 300
-  color-coding: true
-
-commands:
-  enabled:
-    - "/ping"
-    - "/pinglist"
-
-messages:
-  ping-warning: "⚠️ Your ping is too high!"
-  reload-success: "LatencyWatch configuration reloaded."
-'''
+```
 
 | Setting                      | Description                                                                 |
 |------------------------------|-----------------------------------------------------------------------------|
