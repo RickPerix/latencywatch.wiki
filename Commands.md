@@ -18,13 +18,7 @@ All commands are designed to be lightweight and responsive.
 
 ## 🔐 Permissions
 
-To use the plugin’s commands, players must have the appropriate permission nodes.  
-Use a permissions plugin such as **LuckPerms** to assign roles.
-
-- `latencywatch.ping` → Allows use of `/ping`  
-- `latencywatch.pinglist` → Allows use of `/pinglist`  
-- `latencywatch.reload` → Allows reloading the plugin  
-- `latencywatch.bypass` → Grants full immunity from latency checks and restrictions (for staff/admins only)
+To use the plugin’s commands, a player must have the appropriate permission nodes. Use a permissions plugin such as **LuckPerms** to assign roles. There is also the permission `latencywatch.bypass` that allows the player to bypass all plugin restrictions; this permission should only be assigned to trusted users such as staff or administrators, as it grants immunity from latency checks, ping display limits, and any other protections enforced by LatencyWatch.
 
 Example with LuckPerms:
 
