@@ -46,7 +46,7 @@ latencywatch:
 
 ## 🧘 Minimal by Design
 
-LatencyWatch avoids bloated configs and obscure flags. 
+LatencyWatch avoids bloated configs and obscure flags.
 Every setting matters, clean, precise, purposeful.
 
 ---
