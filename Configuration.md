@@ -7,7 +7,7 @@ No clutter—just what you need to monitor latency effectively.
 
 ## 📁 File Location
 
-`/plugins/LatencyWatch/config.yml`
+/plugins/LatencyWatch/config.yml
 
 This file is created automatically the first time the server runs with the plugin.  
 You can edit it with any text editor like Notepad++, VS Code or even nano.
