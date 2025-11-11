@@ -1,6 +1,6 @@
 # ⚙️ Installation
 
-Getting started with LatencyWatch is quick and easy.  
+Getting started with LatencyWatch is quick and easy.
 Just drop the `.jar`, reload, and your server is latency-aware.
 
 ---
@@ -16,7 +16,7 @@ Just drop the `.jar`, reload, and your server is latency-aware.
 
 After placing the file:
 
-1. Restart your server _or_ run `/reload` if supported  
+1. Restart your server _or_ run `/reload` if supported
 2. Run `/plugins` and look for: LatencyWatch ✅
 
 This confirms the plugin was loaded correctly.
@@ -25,12 +25,12 @@ This confirms the plugin was loaded correctly.
 
 ## ☕ Requirements
 
-- Minecraft version `1.18+`  
-- Java `17` or newer  
-- Compatible with:  
-  - 🧩 Paper  
-  - 🔧 Spigot  
-  - 💡 Purpur  
+- Minecraft version `1.18+`
+- Java `17` or newer
+- Compatible with:
+  - 🧩 Paper
+  - 🔧 Spigot
+  - 💡 Purpur
   - 🌀 Bukkit
 
 ---
