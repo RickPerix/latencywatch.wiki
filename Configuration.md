@@ -1,7 +1,7 @@
 # 🛠 Configuration
 
-LatencyWatch uses a simple and clean `config.yml` file located in the plugin folder.  
-No clutter—just what you need to monitor latency effectively.
+LatencyWatch uses a simple and clean `config.yml` file located in the plugin folder. 
+No clutter, just what you need to monitor latency effectively.
 
 ---
 
@@ -9,7 +9,7 @@ No clutter—just what you need to monitor latency effectively.
 
 /plugins/LatencyWatch/config.yml
 
-This file is created automatically the first time the server runs with the plugin.  
+This file is created automatically the first time the server runs with the plugin.
 You can edit it with any text editor like Notepad++, VS Code or even nano.
 
 ---
@@ -46,7 +46,7 @@ latencywatch:
 
 ## 🧘 Minimal by Design
 
-LatencyWatch avoids bloated configs and obscure flags.    
+LatencyWatch avoids bloated configs and obscure flags.  
 Every setting matters, clean, precise, purposeful.
 
 ---
