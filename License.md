@@ -33,14 +33,14 @@ SOFTWARE.
 
 ## 🔗 License File on GitHub
 
-You can find the full license file in the project repository:  
+You can find the full license file in the project repository:
 [View LICENSE.md](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)
 
 ---
 
 ## 🤝 Open Source Spirit
 
-LatencyWatch is meant to be shared, improved, and enjoyed.    
+LatencyWatch is meant to be shared, improved, and enjoyed.
 Feel free to fork, contribute, or build upon it just remember to keep the license intact and respect the original author: **RickPerix** 🛠
 
 ---
