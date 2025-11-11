@@ -18,7 +18,7 @@ All commands are designed to be lightweight and responsive.
 
 ## 🔐 Permissions
 
-To use the reload command of the plugin, a player must have the `latencywatch.reload` permission node.  
+To use the reload command of the plugin, a player must have the `latencywatch.reload` permission node.
 Use a permissions plugin such as **LuckPerms** to assign roles. There are also the permissions `latencywatch.ping` and `latencywatch.pinglist` that allow players to view their own ping and the ping of all online players. These permissions should be assigned based on role and trust level, especially for staff or administrators who need access to latency monitoring tools.
 
 Example with LuckPerms:
@@ -33,7 +33,7 @@ Example with LuckPerms:
 
 ## 💬 In-Game Feedback
 
-LatencyWatch sends quiet status messages when displaying ping or enforcing latency thresholds.  
+LatencyWatch sends quiet status messages when displaying ping or enforcing latency thresholds.
 If a player exceeds a configured limit or attempts a restricted action, they’ll receive a concise warning message.
 
 ---
@@ -56,7 +56,7 @@ Want to see all online players and their ping?
 
 ## 🚀 Designed for Admins
 
-LatencyWatch isn’t overloaded with commands.  
+LatencyWatch isn’t overloaded with commands.
 Just the essentials fast, predictable, and built for control.
 
 ---
