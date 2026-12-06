@@ -1,10 +1,10 @@
-# 📄 License
+# License
 
-LatencyWatch is released under the **MIT License**, a permissive and open-source license designed to give developers freedom while preserving credit and clarity.
+LatencyWatch is released under the **MIT License**, a permissive open-source license that allows developers to use, modify, distribute, and build upon the software while preserving the original copyright notice and license terms.
 
 ---
 
-## 📜 License Terms
+## License Terms
 
 ```text
 MIT License
@@ -29,19 +29,24 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
----
-
-## 🔗 License File on GitHub
-
-You can find the full license file in the project repository:
-[View LICENSE.md](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)
 
 ---
 
-## 🤝 Open Source Spirit
+## License File on GitHub
 
-LatencyWatch is meant to be shared, improved, and enjoyed.
-Feel free to fork, contribute, or build upon it just remember to keep the license intact and respect the original author: **RickPerix** 🛠
+You can find the complete license in the project repository:
+
+[[View LICENSE](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)
+
+---
+
+## Open Source
+
+LatencyWatch is open source and can be forked, modified, and redistributed in accordance with the MIT License.
+
+You're free to use the project as a foundation for your own work, provided that the original copyright notice and license terms are preserved.
+
+Original author: **RickPerix**.
 
 ---
 
