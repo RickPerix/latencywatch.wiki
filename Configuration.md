@@ -1,11 +1,11 @@
-# 🛠 Configuration
+# Configuration
 
 LatencyWatch uses a simple and clean `config.yml` file located in the plugin folder. 
 No clutter, just what you need to monitor latency effectively.
 
 ---
 
-## 📁 File Location
+## File Location
 
 /plugins/LatencyWatch/config.yml
 
@@ -14,7 +14,7 @@ You can edit it with any text editor like Notepad++, VS Code or even nano.
 
 ---
 
-## 🔧 Available Settings
+## Available Settings
 
 ```yaml
 # -----------------------------
@@ -37,14 +37,14 @@ latencywatch:
 
 ---
 
-## 🔍 Notes
+## Notes
 
 - Use `/latencywatchreload` to apply changes after editing the config file
 - `excluded-players` bypass all latency checks
 
 ---
 
-## 🧘 Minimal by Design
+## Minimal by Design
 
 LatencyWatch avoids bloated configs and obscure flags.
 Every setting matters, clean, precise, purposeful.
