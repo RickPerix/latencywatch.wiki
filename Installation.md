@@ -1,39 +1,39 @@
-# ⚙️ Installation
+# Installation
 
-Getting started with LatencyWatch is quick and easy.
-Just drop the `.jar`, reload, and your server is latency-aware.
-
----
-
-## 📥 Download
-
-- Get the latest release from [Modrinth](https://modrinth.com/plugin/latencywatch)
-- Place the `.jar` file inside your server’s `/plugins` directory
+Installing LatencyWatch is straightforward and requires only a few steps. Once installed, the plugin is ready to monitor player latency on your server.
 
 ---
 
-## 🔁 Reload & Verify
+## Download
 
-After placing the file:
-
-1. Restart your server _or_ run `/reload` if supported
-2. Run `/plugins` and look for: LatencyWatch ✅
-
-This confirms the plugin was loaded correctly.
+- Download the latest release from [[Modrinth](https://modrinth.com/plugin/latencywatch)](https://modrinth.com/plugin/latencywatch).
+- Place the downloaded `.jar` file inside your server's `plugins` directory.
 
 ---
 
-## ☕ Requirements
+## Reload & Verify
 
-- Minecraft version `1.18+`
-- Java `17` or newer
+After placing the plugin file:
+
+1. Restart your server to load the plugin.
+2. Run `/plugins` in the server console or in-game.
+3. Look for `LatencyWatch` in the plugin list.
+
+If LatencyWatch appears in the list, the plugin has been loaded successfully.
+
+---
+
+## Requirements
+
+- Minecraft `1.18+`.
+- Java `17` or newer.
 - Compatible with:
-  - 📃 Paper
-  - 🚰 Spigot
-  - 🧊 Purpur
-  - 🪣 Bukkit
-  - 🍃 Folia
+  - Paper
+  - Spigot
+  - Purpur
+  - Bukkit
+  - Folia
 
 ---
 
-Simple setup. Smart monitoring.
+Simple installation. Reliable monitoring.
