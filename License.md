@@ -36,7 +36,7 @@ SOFTWARE.
 
 You can find the complete license in the project repository:
 
-[[View LICENSE](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)
+[View LICENSE](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)
 
 ---
 
