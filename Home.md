@@ -38,7 +38,8 @@ Whether you're investigating connection problems, checking your own latency, or 
 
 ## License & Support
 
-This project is released under the [MIT License](https://github.com/RickPerix/latencywatch/blob/main/LICENSE).
+This project is released under the [MIT License]
+(https://github.com/RickPerix/latencywatch/blob/main/LICENSE).
 
 Need help or want to report an issue? Join the Discord server:
 
