@@ -1,10 +1,10 @@
-# 🎮 Commands
+# Commands
 
 LatencyWatch provides simple administrative commands to help you control latency monitoring with ease.
 
 ---
 
-## 📜 Command List
+## Command List
 
 | Command                  | Description                                                        | Permission               |
 |--------------------------|--------------------------------------------------------------------|---------------------------|
@@ -16,48 +16,55 @@ All commands are designed to be lightweight and responsive.
 
 ---
 
-## 🔐 Permissions
+## Permissions
 
-To use the reload command of the plugin, a player must have the `latencywatch.reload` permission node.
-Use a permissions plugin such as **LuckPerms** to assign roles. There are also the permissions `latencywatch.ping` and `latencywatch.pinglist` that allow players to view their own ping and the ping of all online players. These permissions should be assigned based on role and trust level, especially for staff or administrators who need access to latency monitoring tools.
+Each command requires its corresponding permission node:
 
-Example with LuckPerms:
+- `latencywatch.reload` allows players to reload the plugin configuration.
+- `latencywatch.ping` allows players to check their own ping.
+- `latencywatch.pinglist` allows players to view the current ping of all online players.
 
-/lp user RickPerix permission set latencywatch.reload true
+You can manage these permissions using a permissions plugin such as **LuckPerms**. Assign permissions according to player roles and trust levels, ensuring that administrative privileges are granted only to authorized users.
 
-/lp user RickPerix permission set latencywatch.ping true
+Example commands using LuckPerms:
 
-/lp user RickPerix permission set latencywatch.pinglist true
+`/lp user RickPerix permission set latencywatch.reload true`
 
----
+`/lp user RickPerix permission set latencywatch.ping true`
 
-## 💬 In-Game Feedback
-
-LatencyWatch sends quiet status messages when displaying ping or enforcing latency thresholds.
-If a player exceeds a configured limit or attempts a restricted action, they’ll receive a concise warning message.
+`/lp user RickPerix permission set latencywatch.pinglist true`
 
 ---
 
-## 🧪 Example Usage
+## In-Game Feedback
 
-Want to reload after changing `config.yml`?
+LatencyWatch provides status messages when players use its commands, displaying the requested ping information or confirming configuration reloads.
 
-/latencywatchreload
-
-Want to check your ping?
-
-/ping
-
-Want to see all online players and their ping?
-
-/pinglist
+Messages are designed to be concise and informative, keeping unnecessary chat output to a minimum.
 
 ---
 
-## 🚀 Designed for Admins
+## Example Usage
 
-LatencyWatch isn’t overloaded with commands.
-Just the essentials fast, predictable, and built for control.
+Reload the configuration after modifying `config.yml`:
+
+`/latencywatchreload`
+
+Check your current ping:
+
+`/ping`
+
+View the ping of all online players:
+
+`/pinglist`
+
+---
+
+## Designed for Administrators
+
+LatencyWatch focuses on providing the essential tools for latency monitoring without overwhelming users with unnecessary commands.
+
+Every command has a clear purpose, making the plugin easy to use, manage, and integrate into your server.
 
 ---
 
