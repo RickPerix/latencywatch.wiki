@@ -6,7 +6,7 @@ Installing LatencyWatch is straightforward and requires only a few steps. Once i
 
 ## Download
 
-- Download the latest release from [[Modrinth](https://modrinth.com/plugin/latencywatch)](https://modrinth.com/plugin/latencywatch).
+- Download the latest release from [Modrinth](https://modrinth.com/plugin/latencywatch).
 - Place the downloaded `.jar` file inside your server's `plugins` directory.
 
 ---
